@@ -56,10 +56,12 @@ the icons on the highlighted row pin, type or delete.
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/RajShimpi/omarchy-cliphistory
-omarchy plugin enable techspawn.cliphistory
-omarchy bar put techspawn.cliphistory
+omarchy plugin add https://github.com/RajShimpi/omarchy-cliphistory --enable
 ```
+
+That one command is the whole install: enabling puts the widget on the right of
+the bar (its default section) and starts recording, and
+`omarchy bar move techspawn.cliphistory --section <section>` moves it later.
 
 You can also use **Install plugin** in the Omarchy menu with the repository URL.
 
